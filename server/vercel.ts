@@ -133,7 +133,19 @@ export function createVercelApi(env = process.env) {
   try {
     // Register Express middleware before handling traffic. The pool connects on demand.
     entry.use(runtime(env));
-  } catch {
+  } catch (error) {
+    const issues =
+      error && typeof error === 'object' && 'issues' in error
+        ? (error as { issues: { path: PropertyKey[]; message: string }[] }).issues
+            .map((i) => `${i.path.map(String).join('.')}: ${i.message}`)
+            .join('; ')
+        : undefined;
+    console.error(
+      JSON.stringify({
+        event: 'config_error',
+        detail: issues ?? (error instanceof Error ? error.message : 'unknown').slice(0, 300),
+      }),
+    );
     entry.use((_req, res) =>
       res.set('Cache-Control', 'no-store').status(503).json({ error: 'Servicio no configurado.' }),
     );
