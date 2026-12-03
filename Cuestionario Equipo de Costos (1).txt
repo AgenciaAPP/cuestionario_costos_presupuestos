@@ -1,0 +1,271 @@
+Aquellos que cuentan con (*) son de carácter obligatorio
+
+INICIO
+  │
+  ▼
+INFORMACIÓN GENERAL DE QUIEN DILIGENCIA EL CUESTIONARIO
+
+INGRESE CC:
+
+SE TRAEN AUTOMÁTICAMENTE NOMBRE COMPLETO, CORREO (EDITABLE) Y DIRECCIÓN A LA QUE PERTENECE
+
+INFORMACIÓN GENERAL DEL PROYECTO
+  • Es primera vez que envía este proyecto para estructuración presupuestal (*)
+	|
+        ▼
+	- SI
+_ _ _ _ _ NO
+|
+|	  • Nombre del proyecto (*)
+|	  • Dirección/Subdirección que realiza la solicitud (*)
+|		 |
+|       	▼
+|		- Dirección General
+|		- Dirección Administrativa/Financiera
+|		- Subdirección Inmobiliaria
+|		- Subdirección Paisaje y Patrimonio
+|		- Subdirección de Alianzas Público-Privadas
+|
+|	  • Indica en el mapa donde se realizará la intervención. Ubicación (Incluir Mapa Interactivo) (*)
+|	  • Tipo de proyecto (*) (Puede seleccionar varias)
+|		|
+|	        ▼
+|		- Elaboración de presupuesto de obra
+|		- Arte Urbano
+|		- Actualización de presupuesto existente.
+|		- Verificación o revisión de presupuesto elaborado por terceros.
+|		- Elaboración de Análisis de Precios Unitarios (APU) 
+|		- Elaboración de presupuesto de interventoría.
+|		- Elaboración de presupuesto de consultoría (Estudios y Diseños)
+|		- Estimación presupuestal preliminar. 
+|			(Menos requerimientos técnicos)
+|		- Concepto técnico en costos y presupuestos.
+|		- Otro ¿Cuál?
+|
+| 	• Indica el área aproximada de la intervención (m² - global)
+|	• Define el nivel de prioridad (*)
+|		|
+|       	▼
+|		- Alto (2-3 días hábiles)
+|		- Medio (4-8 días hábiles)
+|		- Bajo (+8 días hábiles)
+|
+|	NOTA: Tras seleccionar alguna de estas opciones debe salir un anuncio en el que se
+|	notifique en que posición de espera se encuentra. 
+|
+|
+| 	• Selecciona el modelo de contratación (*)
+|		|
+|        	▼
+|		- Prestación de Servicios
+|		- Administración Delegada
+|		- Concurso de Méritos
+|		- Licitación de Obra Pública
+|
+|	  • Elige el origen de los recursos (*)
+|		|
+|       	▼
+|		- Distrito
+|		- Propios (Agencia APP)
+|		- Otro ¿Cuál?
+|
+| 	• Indica el alcance de la intervención (*) (Pregunta Abierta - Mínimo 50 palabras)
+|   	(construcción nueva, remodelación,
+|     	ampliación, mantenimiento, etc.)
+| 	 │
+| 	 ▼
+|	¿El proyecto dispone de planos acotados del proyecto?
+|  	│
+|  	├── SÍ
+|  	│     │
+|  	│     ▼
+|  	│  Agrega el LINK con toda la información relacionada (*) --> NOTA: Es necesario que se de acceso a los correos: el contacto que indique el equipo y costosypresupuestos@app.gov.co
+|  	│     │
+|  	│     ├── DWG
+|  	│     │      │
+| 	│     │      ▼
+|	│     │  Adjuntar:
+|	│     │  • Planta arquitectónica
+|	│     │  • Alzados/Fachadas
+|  	│     │  • Cortes
+|  	│     │  • Detalles constructivos
+|  	│     │
+|  	│     └── PDF
+|  	│            │
+|  	│            ▼
+|  	│        Adjuntar:
+|  	│        • Planta arquitectónica
+|  	│        • Alzados/Fachadas
+|  	│        • Cortes
+|  	│        • Detalles constructivos
+|  	│
+|  	│     ▼
+|  	│  A continuación deberás definir al mayor detalle posible las PROPIEDADES DEL PROYECTO
+|  	│  • ¿Cuál será el Sistema constructivo principal?
+|  	│    (concreto, mampostería, metálico,
+|  	│     liviano, mixto, etc.)
+|  	│  • Materiales principales
+|  	│  • ¿El diseño cuenta con uno o varios acabados específicos?
+|  	│  • ¿La obra se realizará en altura? ¿A que altura se realizará? (Si Aplica - Obligatorio si es Arte Urbano)
+|  	│  • Existe algún requisitos especial que aún no se haya mencionado (PREGUNTA ABIERTA)
+|  	│    (impermeabilización, aislamiento,
+|  	│     accesibilidad, etc.)
+| 	│
+|  	│     ▼
+|  	│  ¿Dispone de cantidades de obra?
+|  	│     │
+|  	│     ├── SÍ
+|  	│     │      │
+|  	│     │      ▼
+|  	│     │  Adjuntar: LINKKKK --> NOTA: Es necesario que se de acceso a los correos: el contacto que indique el equipo y costosypresupuestos@app.gov.co
+|  	│     │  • Excel
+|  	│     │  • PDF
+|  	│     │  • Base de cantidades
+|  	│     │
+|  	│     │     
+|  	│     └── NO
+|  	│            │
+|  	│            ▼
+|  	│          BANNER ALERTA: Se realizarán mediciones a partir de los
+|  	│          planos para determinar las cantidades, las mismas pueden 
+|	|	   deberán ser revisadas y aprobadas por el equipo de diseño.            
+|  	│
+|  	│
+|  	│     ▼
+|  	│   ¿El proyecto indicado cuenta con especificaciones técnicas (estudios y diseños estructural, eléctrico,
+|	hidrosanitario, etc.)?
+|  	│     │
+|  	│     ├── SÍ → Adjuntar (LINKKK) --> NOTA: Es necesario que se de acceso a los correos: el contacto que indique el equipo y costosypresupuestos@app.gov.co
+|  	│     └── NO → Continuar
+| 	│
+|  	│
+|  	└── NO
+|        │
+|        ▼
+|    	¿Dispone de renders, imágenes
+|    	o referencias visuales?
+|        	│
+|        	├── SÍ
+|        	│     │
+|        	│     ▼
+|        	│  Adjuntar: LINKKKK --> NOTA: Es necesario que se de acceso a los correos: el contacto que indique el equipo y costosypresupuestos@app.gov.co
+|       	│  • Renders
+|        	│  • Imágenes
+|        	│  • Fotografías
+|        	│  • Referencias similares
+|        	│
+|        	│     ▼
+|       	│  DESCRIPCIÓN TÉCNICA DEL PROYECTO
+|        	│  • Uso del espacio
+|        	│  • Dimensiones aproximadas
+|        	│  • Área estimada
+|        	│  • Materiales deseados
+|        	│  • Acabados requeridos
+|        	│  • Altura (Si Aplica - Obligatorio si es Arte Urbano)
+|        	│  • Instalaciones requeridas
+|        	│    (eléctricas, hidrosanitarias,
+|        	│     iluminación, aire acondicionado,
+|        	│     redes especiales, etc.)
+|        	│
+|        	│
+|        	└── NO
+|              		│
+|              		▼
+|          	DESCRIPCIÓN TÉCNICA OBLIGATORIA
+|          		• ¿Qué se desea construir?
+|          		• Área aproximada
+|          		• Dimensiones estimadas
+|          		• Materiales previstos
+|          		• Tipo de acabado
+|          		• Altura (Si Aplica - Obligatorio si es Arte Urbano)
+|          		• Uso del proyecto
+|          		• Requerimientos especiales
+|          		• Instalaciones requeridas
+|          		• Estado actual del lugar (si aplica). Fotografía y/o estudio patológico.
+|
+|_ _ _ _ _ _ _	Elija el proyecto que desea modificar (Se despliega lista con los proyectos
+		enviados por la persona que está diligenciando el cuestionario)
+
+		¿Cuál es el motivo del envío nuevamente?
+		|
+		|_ Superó el límite presupuestal
+		|	|
+		|	|_ _ _ _ ¿Cambio el modelo de contratación?
+		|			- NO
+		|			- SI
+		|			   |_ _ ¿Cuál es el modelo de contratación?
+		|						- Prestación de Servicios
+		|						- Administración Delegada
+		|						- Concurso de Méritos
+		|						- Licitación de Obra Pública
+		|
+		|		 ¿Cambio la fuente de financiación?
+		|			- NO
+		|			- SI
+		|			   |_ _ ¿Cuál es la fuente de financiación?
+		|						- Distrito
+		|						- Propio
+		|						- Otro. ¿Cuál?
+		|
+		|		 ¿Cuál es el límite presupuestal? (PREGUNTA ABIERTA)
+		|
+		|   		 ¿Cuáles son los elementos prescindibles del proyecto? (PREGUNTA ABIERTA)
+		|
+		|_ Modificaciones en los diseños
+		|	|
+		|	|_ _ _ _ ¿Cambio el modelo de contratación?
+		|			- NO
+		|			- SI
+		|			   |_ _ ¿Cuál es el modelo de contratación?
+		|						- Prestación de Servicios
+		|						- Administración Delegada
+		|						- Concurso de Méritos
+		|						- Licitación de Obra Pública
+		|
+		|		 ¿Cambio la fuente de financiación?
+		|			- NO
+		|			- SI
+		|			   |_ _ ¿Cuál es la fuente de financiación?
+		|						- Distrito
+		|						- Propio
+		|						- Otro. ¿Cuál?
+		|
+		|		 Explique brevemente la modificación, materiales, nuevos elementos,
+		|		 eliminación de elementos, etc. (Mínimo 100 palabras)
+		|
+		|          	DESCRIPCIÓN TÉCNICA OBLIGATORIA
+		|          		• ¿Qué se desea construir?
+		|          		• Área aproximada
+		|          		• Dimensiones estimadas
+		|          		• Materiales previstos
+		|          		• Tipo de acabado
+		|          		• Altura (Si Aplica - Obligatorio si es Arte Urbano)
+		|          		• Uso del proyecto
+		|          		• Requerimientos especiales
+		|          		• Instalaciones requeridas
+		|          		• Estado actual del lugar (si aplica). 
+		|			• Fotografía y/o estudio patológico.
+		|		
+		|		 Incluya planos, renders, fotografías que referencien los cambios
+		|		 realizados. 
+		|
+		|_ Otro ¿Cuál?
+			|
+			|_ _ _ _ ¿Cambio el modelo de contratación?
+					- NO
+					- SI
+					   |_ _ ¿Cuál es el modelo de contratación?
+								- Prestación de Servicios
+								- Administración Delegada
+								- Concurso de Méritos
+								- Licitación de Obra Pública
+		
+				 ¿Cambio la fuente de financiación?
+					- NO
+					- SI
+					   |_ _ ¿Cuál es la fuente de financiación?
+								- Distrito
+								- Propio
+								- Otro. ¿Cuál?
+
+				Describe brevemente a que se debe la modificación. (Al menos 50 palabras)

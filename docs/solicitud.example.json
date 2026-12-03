@@ -1,0 +1,43 @@
+{
+  "applicant": {
+    "id": "",
+    "document": "001234567",
+    "name": "Juan Pérez",
+    "email": "juan@example.com",
+    "department": ""
+  },
+  "request": {
+    "kind": "new",
+    "project": {
+      "name": "Recuperación del parque",
+      "department": "Dirección General",
+      "types": ["Elaboración de presupuesto de obra"],
+      "location": {
+        "latitude": 6.2442,
+        "longitude": -75.5812,
+        "address": "Medellín"
+      },
+      "priority": "Media",
+      "scope": "Se solicita la recuperación del espacio público del parque barrial mediante mantenimiento de senderos, renovación de mobiliario, mejoramiento de accesibilidad, revisión de iluminación y adecuación de zonas de permanencia. El presupuesto deberá considerar actividades preliminares, materiales, mano de obra, transporte, instalación y disposición de residuos, conforme a los planos y documentos técnicos compartidos para esta intervención."
+    }
+  },
+  "procurement": {
+    "contract": "Administración Delegada",
+    "funding": "Distrito"
+  },
+  "technical": {
+    "hasPlans": "Sí",
+    "atHeight": "No",
+    "hasQuantities": "No",
+    "hasSpecs": "No"
+  },
+  "documentation": {
+    "plansUrl": "https://drive.google.com/drive/folders/ejemplo"
+  },
+  "metadata": {
+    "schemaVersion": 1,
+    "confirmed": true,
+    "submittedAt": "2026-11-06T18:00:00.000Z",
+    "idempotencyKey": "37bd0e30-d8a2-4d11-95d3-2ef8464c2f80"
+  }
+}

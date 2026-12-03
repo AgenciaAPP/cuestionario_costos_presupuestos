@@ -1,0 +1,33 @@
+:root {
+  --font-sans: 'Manrope Variable', 'Segoe UI', sans-serif;
+  --primary: #18564b;
+  --primary-hover: #104338;
+  --primary-soft: #eef5f1;
+  --primary-border: #b9cec3;
+  --canvas: #f5f6f5;
+  --surface: #ffffff;
+  --text: #243b35;
+  --text-muted: #5c6962;
+  --border: #e1e7e3;
+  --success: #296c48;
+  --warning: #86602a;
+  --warning-soft: #fcf7ed;
+  --error: #b33f3f;
+  --error-soft: #fff5f4;
+  --radius: 10px;
+  --shadow: 0 3px 14px #173b2f04;
+  --on-primary: #ffffff;
+  --brand-accent: #7b9b80;
+  --primary-selected: #e8efe9;
+  --primary-hover-border: #94b09e;
+  --primary-ring: #18564b16;
+  --surface-tint: #fbfcfa;
+  --surface-muted: #eef1eb;
+  --input-border: #d5ded8;
+  --skeleton: #e9eee8;
+  --warning-border: #eddfc4;
+  --shadow-soft: #19382e05;
+  --shadow-medium: #14352720;
+  --shadow-map: #00000055;
+  --backdrop: #1c302c66;
+}
