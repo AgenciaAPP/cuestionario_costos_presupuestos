@@ -1,3 +1,3 @@
-import { createVercelApi } from '../server/vercel';
+import { createVercelApi } from '../server/vercel.js';
 
 export default createVercelApi();

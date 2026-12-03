@@ -1,6 +1,6 @@
 import type { Pool, PoolConnection } from 'mysql2/promise';
-import type { Config } from './config';
-import { connectionRows, inspectCostosSchema } from './schema';
+import type { Config } from './config.js';
+import { connectionRows, inspectCostosSchema } from './schema.js';
 
 type DatabaseCheck = {
   mysql: 'available' | 'unavailable' | 'timeout';

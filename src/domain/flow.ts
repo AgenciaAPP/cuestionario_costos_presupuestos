@@ -11,7 +11,7 @@ import {
   type RequestPayload,
   type Step,
   type StepId,
-} from './model';
+} from './model.js';
 
 export interface FieldDefinition {
   name: FieldName;

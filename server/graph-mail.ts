@@ -1,7 +1,7 @@
 import { readFile } from 'node:fs/promises';
 import { parse } from 'dotenv';
 import nodemailer, { type SendMailOptions } from 'nodemailer';
-import type { MailTransport } from './mail';
+import type { MailTransport } from './mail.js';
 
 export const graphSender = 'notificacionesmop@app.gov.co';
 export const graphRecipient = 'costosypresupuestos@app.gov.co';

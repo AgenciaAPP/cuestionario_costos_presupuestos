@@ -1,13 +1,13 @@
 import express from 'express';
 import mysql from 'mysql2/promise';
 import { attachDatabasePool, waitUntil } from '@vercel/functions';
-import { createApp } from './app';
-import { createAvailability } from './availability';
-import { loadConfig, mysqlOptions } from './config';
-import { graphRecipient, graphSender, graphTransport, parseGraphMailConfig } from './graph-mail';
-import { deliverOne, safeError } from './mail';
-import { createMailBatch } from './mail-batch';
-import { MysqlRepository } from './repository';
+import { createApp } from './app.js';
+import { createAvailability } from './availability.js';
+import { loadConfig, mysqlOptions } from './config.js';
+import { graphRecipient, graphSender, graphTransport, parseGraphMailConfig } from './graph-mail.js';
+import { deliverOne, safeError } from './mail.js';
+import { createMailBatch } from './mail-batch.js';
+import { MysqlRepository } from './repository.js';
 
 export function loadVercelConfig(env: NodeJS.ProcessEnv) {
   const deployment = env.VERCEL_ENV;

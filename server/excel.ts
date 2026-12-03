@@ -1,5 +1,5 @@
 import ExcelJS from 'exceljs';
-import type { StoredRequest } from './domain';
+import type { StoredRequest } from './domain.js';
 
 const bogotaClock = new Intl.DateTimeFormat('en-GB', {
   timeZone: 'America/Bogota',

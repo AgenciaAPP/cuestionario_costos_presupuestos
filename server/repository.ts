@@ -1,7 +1,7 @@
 import { randomUUID } from 'node:crypto';
 import { setTimeout as delay } from 'node:timers/promises';
 import type { Pool, PoolConnection, RowDataPacket, ResultSetHeader } from 'mysql2/promise';
-import type { FormValues, RequestPayload } from '../src/domain/model';
+import type { FormValues, RequestPayload } from '../src/domain/model.js';
 import {
   bogotaYear,
   fingerprint,
@@ -11,7 +11,7 @@ import {
   receipt,
   reference,
   type StoredRequest,
-} from './domain';
+} from './domain.js';
 
 export interface Repository {
   register(payload: RequestPayload, answers: FormValues, owner: string): Promise<StoredRequest>;

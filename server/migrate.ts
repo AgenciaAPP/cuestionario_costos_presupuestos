@@ -1,7 +1,7 @@
 import mysql from 'mysql2/promise';
-import { loadConfig, mysqlOptions } from './config';
-import { applyCostosMigration, verifyMigrationTarget } from './schema-migration';
-import { connectionRows, inspectCostosSchema } from './schema';
+import { loadConfig, mysqlOptions } from './config.js';
+import { applyCostosMigration, verifyMigrationTarget } from './schema-migration.js';
+import { connectionRows, inspectCostosSchema } from './schema.js';
 
 async function main() {
   const [mode, ...extra] = process.argv.slice(2);
