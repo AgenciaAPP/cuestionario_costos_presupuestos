@@ -11,5 +11,5 @@
     { "source": "/api/:path*", "destination": "/api/costos" },
     { "source": "/health/:path*", "destination": "/api/costos" }
   ],
-  "crons": [{ "path": "/api/cron/mail", "schedule": "* * * * *" }]
+  "crons": [{ "path": "/api/cron/mail", "schedule": "0 0 * * *" }]
 }
