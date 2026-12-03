@@ -1,10 +1,10 @@
 import mysql from 'mysql2/promise';
-import { createApp } from './app';
-import { loadConfig, mysqlOptions } from './config';
-import { MysqlRepository } from './repository';
-import { smtpTransport, startWorker } from './mail';
-import { createAvailability, isSmtpConfigured } from './availability';
-import { graphRecipient, graphSender, graphTransport, readGraphMailConfig } from './graph-mail';
+import { createApp } from './app.js';
+import { loadConfig, mysqlOptions } from './config.js';
+import { MysqlRepository } from './repository.js';
+import { smtpTransport, startWorker } from './mail.js';
+import { createAvailability, isSmtpConfigured } from './availability.js';
+import { graphRecipient, graphSender, graphTransport, readGraphMailConfig } from './graph-mail.js';
 
 async function main() {
   const config = loadConfig();

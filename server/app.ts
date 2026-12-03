@@ -5,8 +5,8 @@ import cookieParser from 'cookie-parser';
 import { rateLimit } from 'express-rate-limit';
 import { createHash, randomBytes, timingSafeEqual } from 'node:crypto';
 import { z } from 'zod';
-import type { Config } from './config';
-import type { Repository } from './repository';
+import type { Config } from './config.js';
+import type { Repository } from './repository.js';
 import {
   bogotaYear,
   HttpError,
@@ -15,10 +15,10 @@ import {
   projectOf,
   receipt,
   validatePayload,
-} from './domain';
-import { safeError } from './mail';
-import { generateExcel } from './excel';
-import type { GetReadiness } from './availability';
+} from './domain.js';
+import { safeError } from './mail.js';
+import { generateExcel } from './excel.js';
+import type { GetReadiness } from './availability.js';
 
 type AppOptions = {
   trustProxy?: 1;

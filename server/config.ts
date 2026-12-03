@@ -1,7 +1,7 @@
 import { config as loadEnv } from 'dotenv';
 import { readFileSync } from 'node:fs';
 import { z } from 'zod';
-import { injectMysqlPassword, externalFile } from './private-environment';
+import { injectMysqlPassword, externalFile } from './private-environment.js';
 if (process.env.NODE_ENV !== 'test' && !process.env.VERCEL_ENV && process.env.VERCEL !== '1')
   loadEnv({ quiet: true });
 const bool = (fallback: string) =>

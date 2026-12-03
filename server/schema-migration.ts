@@ -1,7 +1,7 @@
 import { createHash } from 'node:crypto';
 import { readFile } from 'node:fs/promises';
 import type { Connection } from 'mysql2/promise';
-import { connectionRows, inspectCostosSchema, tableNames } from './schema';
+import { connectionRows, inspectCostosSchema, tableNames } from './schema.js';
 
 export async function verifyMigrationTarget(db: Connection, database: string) {
   const query = connectionRows(db);

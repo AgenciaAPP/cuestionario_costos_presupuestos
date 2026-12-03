@@ -1,13 +1,13 @@
 import { createHash } from 'node:crypto';
-import { payloadSchema } from '../src/domain/submission';
-import { buildPayload, cleanValues, getFields, getSteps, validateStep } from '../src/domain/flow';
+import { payloadSchema } from '../src/domain/submission.js';
+import { buildPayload, cleanValues, getFields, getSteps, validateStep } from '../src/domain/flow.js';
 import {
   emptyForm,
   type FormValues,
   type Project,
   type Receipt,
   type RequestPayload,
-} from '../src/domain/model';
+} from '../src/domain/model.js';
 
 export class HttpError extends Error {
   constructor(

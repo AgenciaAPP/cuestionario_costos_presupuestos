@@ -1,9 +1,9 @@
 import nodemailer, { type SendMailOptions } from 'nodemailer';
-import type { Config } from './config';
-import type { StoredRequest } from './domain';
-import { generateExcel } from './excel';
-import type { Repository } from './repository';
-import { GraphMailError } from './graph-mail';
+import type { Config } from './config.js';
+import type { StoredRequest } from './domain.js';
+import { generateExcel } from './excel.js';
+import type { Repository } from './repository.js';
+import { GraphMailError } from './graph-mail.js';
 
 export interface MailTransport {
   sendMail(mail: SendMailOptions): Promise<{ accepted?: unknown[]; rejected?: unknown[] }>;
